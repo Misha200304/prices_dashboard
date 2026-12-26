@@ -132,25 +132,33 @@ Date,Commodity,Price,Unit,Source,Regions_Reported,Series,Source_URL,Retrieved_At
 2026-10-30,UAN 28%,497.39,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-10-30,2026-12-12T11:51:11+00:00
 2026-10-30,UAN 32%,647.84,USD/short ton,FertilizerPrice.com weekly report,4,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-10-30,2026-12-12T11:51:11+00:00
 2026-10-30,Urea,824.49,USD/short ton,FertilizerPrice.com weekly report,5,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-10-30,2026-12-12T11:51:11+00:00
-2026-11-13,Anhydrous Ammonia,941.75,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-13,DAP,946.99,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-13,MAP,984.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-13,Potash (MOP),521.5,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-13,UAN 28%,533.93,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-13,UAN 32%,510.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-13,Urea,750.0,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-19T01:14:56+00:00
-2026-11-27,Ammonium Sulfate (AMS),484.0,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,Anhydrous Ammonia,901.13,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,DAP,731.55,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,MAP,967.07,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,Potash (MOP),522.11,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,UAN 28%,512.55,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,UAN 32%,511.79,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-11-27,Urea,726.51,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-19T01:14:57+00:00
-2026-12-11,Anhydrous Ammonia,992.22,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
-2026-12-11,DAP,946.99,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
-2026-12-11,MAP,948.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
-2026-12-11,Potash (MOP),526.47,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
-2026-12-11,UAN 28%,533.93,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
-2026-12-11,UAN 32%,540.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
-2026-12-11,Urea,750.0,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-19T01:14:57+00:00
+2026-11-13,Anhydrous Ammonia,941.75,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-13,DAP,946.99,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-13,MAP,984.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-13,Potash (MOP),521.5,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-13,UAN 28%,533.93,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-13,UAN 32%,510.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-13,Urea,750.0,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-13,2026-12-26T02:18:18+00:00
+2026-11-27,Ammonium Sulfate (AMS),484.0,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,Anhydrous Ammonia,901.13,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,DAP,731.55,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,MAP,967.07,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,Potash (MOP),522.11,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,UAN 28%,512.55,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,UAN 32%,511.79,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-11-27,Urea,726.51,USD/short ton,FertilizerPrice.com weekly report,3,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-11-27,2026-12-26T02:18:18+00:00
+2026-12-11,Anhydrous Ammonia,992.22,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-11,DAP,946.99,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-11,MAP,948.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-11,Potash (MOP),526.47,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-11,UAN 28%,533.93,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-11,UAN 32%,540.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-11,Urea,750.0,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-11,2026-12-26T02:18:19+00:00
+2026-12-25,Ammonium Sulfate (AMS),553.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,Anhydrous Ammonia,992.22,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,DAP,958.82,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,MAP,948.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,Potash (MOP),537.7,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,UAN 28%,553.93,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,UAN 32%,540.0,USD/short ton,FertilizerPrice.com weekly report,1,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
+2026-12-25,Urea,768.75,USD/short ton,FertilizerPrice.com weekly report,2,reported_national,https://fertilizerprice.com/news/fertilizer-prices-week-2026-12-25,2026-12-26T02:18:19+00:00
